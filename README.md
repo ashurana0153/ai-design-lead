@@ -21,7 +21,15 @@ It also has three other modes:
    - "Critique this screen"
    - "Interview me"
 
-To use Figma, connect the Figma MCP in your own Claude Code setup (for example `claude mcp add --transport http figma https://mcp.figma.com/mcp`, then `/mcp` to sign in).
+## Using it with Figma
+
+Connect the Figma MCP in your own Claude Code setup (for example `claude mcp add --transport http figma https://mcp.figma.com/mcp`, then `/mcp` to sign in). Then paste a Figma link and say what you want, for example "Critique this flow" or "Redesign this screen".
+
+With Figma connected, the agent reads the file first, works on a copy so your original design stays untouched, uses the file's own variables and components, and checks every changed frame before reporting. Without Figma, it says so and gives a written specification instead.
+
+## Using it in the Claude app (chat or desktop)
+
+An agent file only loads in Claude Code. In the Claude app, use the skill version of this agent instead. The instructions are the same.
 
 ## Notes
 
